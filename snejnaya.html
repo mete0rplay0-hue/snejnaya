@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <style>
+
+            .pink { color: pink;
+            }
+            .brown {color: brown;
+            }
+            .blue {color: blue;
+            } 
+            .m1 {margin: 10px;
+                display: inline-block;  
+            padding: 10px;
+        border: green 1px dashed;
+    border-radius: 10px;}
+    .center {
+        text-align: center;
+    }
+    .container {
+        display: flex;
+    }
+    .box {
+        margin: 10px;
+        padding: 20px;
+        border: brown 3px dashed;
+    }
+    .bold {
+        font-weight: 900;   
+    }
+    body {
+        font-family: "Inter", sans-serif;
+        line-height: 1.5;
+        animation: bg-anim 5s infinite;
+    }
+    @media (max-width: 600px) {
+        .container {
+            flex-direction: column;
+        }
+    }
+    .btn {
+        display: inline;
+        padding: 10px 20px;
+        background: blue;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px black;
+        transition: background 3.0s;
+    }
+    .btn:hover {
+        background: rgb(0, 0, 79);
+    }
+    .shift {
+        position: relative;
+        top: 50px;
+        left: 50px;
+    }
+    .wrap {
+        position: relative;
+    }
+    .overlay {
+        position: absolute;
+        top: 950px;
+        left: 500px;
+        color: aquamarine;
+        padding: 5px 10px;
+        font-size: 50px;
+    }
+    .box:nth-of-type(2) {
+        background: yellow;
+    }
+    @keyframes bg-anim {
+        0% {background: #87CEEB; }
+        50% {background: #2f2fff;}
+        100% {background: #87CEEB;}
+    }
+        </style>
+    </head>
+<body>
+    <div class="container">
+        <div class="box shift">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+    <div class="center">
+        <h1 class="m1">Снежная</h1>
+    </div>
+    <p>Восьмое государство <span class="bold">Тейвата</span>, правитель данного региона Царица.</p>
+    <p>В данном регионе есть способ правления вече</p>
+    <p>Идеалогия данного города - <span class="pink">любовь</span></p>
+    <p>Важные аспекты:</p>
+    <p><a class="btn" href="https://genshin-impact.fandom.com/ru/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F">Ссылка</a> для ознакомления</p>
+    <p>Фото пейзажа:</p>
+    <div class="wrap"><img src="https://avatars.mds.yandex.net/i?id=4d204eb6d93cd330cdd5a970de765e04_l-15286066-images-thumbs&n=13" alt="Изображена главная площадь города"></div>
+    <span class="overlay"><p>Снежная</p></span>
+    <ul>
+        <li class="pink">Любовь</li>
+        <li class="brown">Вече</li>
+        <li class="blue">Вечная зима</li>
+    </ul>
+</body>
+</html>
+            
+
+
